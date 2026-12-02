@@ -71,6 +71,7 @@ No se implementará backend ni conexión a base de datos durante la fase de vali
 ## 5. Funcionalidades frontend
 
 ### Inicio
+
 - Hero animado con campañas comerciales.
 - Carrusel promocional.
 - Categorías destacadas.
@@ -81,6 +82,7 @@ No se implementará backend ni conexión a base de datos durante la fase de vali
 - Información comercial y de entregas.
 
 ### Catálogo
+
 - Búsqueda.
 - Filtros.
 - Ordenamiento.
@@ -88,6 +90,7 @@ No se implementará backend ni conexión a base de datos durante la fase de vali
 - Navegación por categorías.
 
 ### Producto
+
 - Galería de imágenes.
 - Nombre, precio y descripción.
 - Variantes, cuando corresponda.
@@ -96,6 +99,7 @@ No se implementará backend ni conexión a base de datos durante la fase de vali
 - Acciones de compra.
 
 ### Carrito
+
 - Agregar y eliminar productos.
 - Modificar cantidades.
 - Calcular subtotal.
@@ -103,6 +107,7 @@ No se implementará backend ni conexión a base de datos durante la fase de vali
 - Preparar mensaje de pedido.
 
 ### WhatsApp
+
 - Número configurado: +1 849-532-8900.
 - Generación automática del resumen del pedido.
 - Cantidades y subtotal.
@@ -111,6 +116,7 @@ No se implementará backend ni conexión a base de datos durante la fase de vali
 - Modo demostración seguro hasta aprobación comercial.
 
 ### Experiencia
+
 - Responsive y mobile-first.
 - Modo claro y oscuro.
 - Animaciones fluidas.
@@ -172,4 +178,4 @@ La aprobación visual del cliente es un requisito previo al desarrollo de la inf
 
 **Store Cabrera — Dynamic Shopping**
 
-*De todo. Para todos.*
+_De todo. Para todos._
