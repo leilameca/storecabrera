@@ -59,6 +59,14 @@ npm run test:e2e
 
 Playwright usa Google Chrome instalado (`channel: chrome`). Si no lo tienes, instala Chrome o adapta el canal a tu entorno. Las capturas y trazas de fallos se generan durante las pruebas; los resultados y límites reales se documentan en `docs/qa.md`.
 
+## Netlify
+
+La configuración reproducible está en `netlify.toml`: Node 24, comando `npm run build` y directorio de publicación `.next`. Netlify detecta Next.js y configura su adaptador automáticamente. La URL pública de esta demo es `https://storecabrera.netlify.app`.
+
+Mientras el Pull Request de la maqueta siga abierto, selecciona `feat/dynamic-shopping` como rama de publicación en Netlify. La rama `main` todavía contiene únicamente el brief original; publicarla en ese estado no sirve la aplicación. Después de revisar y fusionar el PR, se puede cambiar la rama de publicación a `main`.
+
+La carpeta base es la raíz del repositorio (vacía en la configuración de Netlify). Después de corregir la rama, ejecuta un nuevo despliegue y verifica inicio, catálogo, detalle e imágenes antes de compartir el enlace.
+
 ## Vercel
 
 Importa el repositorio en Vercel, selecciona el preset Next.js y conserva `npm run build` como comando de compilación. La raíz del proyecto es la raíz del repositorio. No requiere base de datos, claves privadas ni variables obligatorias. Configura `NEXT_PUBLIC_SITE_URL` con el origen de la preview para que los enlaces Open Graph sean absolutos. El proyecto mantiene `noindex,nofollow` y `robots.txt` bloqueado; no genera un sitemap comercial.
