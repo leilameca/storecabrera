@@ -39,9 +39,9 @@ npm start
 
 Número configurado: **+1 849-532-8900**. El generador prepara un mensaje con producto, variante, cantidad, precio unitario, subtotales, total estimado, destino y observaciones. La pantalla de revisión permite copiarlo.
 
-`DEMO_MODE` está fijado en `true`: no se presenta ningún enlace de envío a WhatsApp. La función de URL queda preparada y probada para una fase comercial posterior. Revisar o copiar no equivale a recibir, pagar o confirmar un pedido. El acceso móvil de WhatsApp informa del modo demo y del teléfono.
+`DEMO_MODE` está fijado en `true`: no se presenta ningún enlace de envío a WhatsApp. La función de URL queda preparada y probada para una fase comercial posterior. Revisar o copiar no equivale a recibir, pagar o confirmar un pedido. El botón flotante de WhatsApp abre una conversación general con el negocio, sin texto de pedido ni productos ficticios. Las redes del negocio están en el footer: Instagram @online_store_cabrera y TikTok @online.store.cabr, según las capturas proporcionadas.
 
-El carrito y los favoritos persisten en el navegador, sin datos personales enviados a servidores. El modo claro es predeterminado; el tema elegido se guarda localmente. El carrusel se pausa al pasar el puntero, enfocar controles, navegar manualmente o activar movimiento reducido. Los diálogos usan foco modal nativo, Escape y restitución del foco.
+El carrito y los favoritos persisten en el navegador, sin datos personales enviados a servidores. El modo claro es predeterminado; el tema elegido se guarda localmente. El hero cambia de campaña automáticamente, sin botones de pausa, flechas, puntos ni contadores visibles. Se detiene al pasar el puntero, enfocar el banner o pulsar Escape, y respeta movimiento reducido. Los diálogos usan foco modal nativo, Escape y restitución del foco.
 
 ## Pruebas
 

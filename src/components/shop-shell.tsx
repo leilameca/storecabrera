@@ -6,6 +6,7 @@ import { useShop } from "@/store/shop";
 import { Header } from "./header";
 import { Footer } from "./footer";
 import { Cart } from "./cart";
+import { WhatsAppFloat } from "./whatsapp-float";
 export function ShopShell({ children }: { children: React.ReactNode }) {
   const [dark, setDark] = useState(false),
     notice = useShop((s) => s.notice),
@@ -44,6 +45,7 @@ export function ShopShell({ children }: { children: React.ReactNode }) {
       {children}
       <Footer />
       <Cart />
+      <WhatsAppFloat />
       <div
         role="status"
         aria-live="polite"

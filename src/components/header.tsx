@@ -13,7 +13,6 @@ import {
   MapPin,
   Home,
   LayoutGrid,
-  MessageCircle,
 } from "lucide-react";
 import { categories } from "@/data/products";
 import { useShop } from "@/store/shop";
@@ -136,17 +135,9 @@ export function Header({
           <Heart size={21} />
           Favoritos
         </Link>
-        <button
-          onClick={() =>
-            useShop
-              .getState()
-              .notify(
-                "Demo: consulta el número +1 849-532-8900. No se enviará un pedido real.",
-              )
-          }
-        >
-          <MessageCircle size={21} />
-          WhatsApp
+        <button onClick={() => open(true)}>
+          <ShoppingBag size={21} />
+          Carrito
         </button>
       </nav>
     </>

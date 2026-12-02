@@ -2,7 +2,6 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence, useReducedMotion } from "motion/react";
-import { Pause, Play, ChevronLeft, ChevronRight } from "lucide-react";
 import { products } from "@/data/products";
 import { ProductImage } from "./product-image";
 const slides = [
@@ -48,34 +47,39 @@ const slides = [
 ];
 export function Hero() {
   const [index, setIndex] = useState(0),
-    [paused, setPaused] = useState(false),
-    [hover, setHover] = useState(false),
-    [focus, setFocus] = useState(false);
+    [paused, setPaused] = useState(false);
   const reduced = useReducedMotion();
   const s = slides[index];
   useEffect(() => {
-    if (paused || hover || focus || reduced) return;
+    if (paused || reduced) return;
     const timer = setInterval(() => {
       if (!document.hidden) setIndex((i) => (i + 1) % slides.length);
     }, 6500);
     return () => clearInterval(timer);
-  }, [paused, hover, focus, reduced]);
-  const manual = (i: number) => {
-    setPaused(true);
-    setIndex((i + slides.length) % slides.length);
-  };
+  }, [paused, reduced]);
+  useEffect(() => {
+    const stop = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setPaused(true);
+    };
+    window.addEventListener("keydown", stop);
+    return () => window.removeEventListener("keydown", stop);
+  }, []);
   return (
     <section className="hero-layout" aria-label="Colecciones destacadas">
       <div
         className="main-hero"
+        role="region"
+        aria-label="Campañas destacadas"
+        aria-describedby="campaign-help"
         aria-roledescription="carrusel"
-        onMouseEnter={() => setHover(true)}
-        onMouseLeave={() => setHover(false)}
-        onFocusCapture={() => setFocus(true)}
-        onBlurCapture={(e) => {
-          if (!e.currentTarget.contains(e.relatedTarget)) setFocus(false);
-        }}
+        tabIndex={0}
+        onMouseEnter={() => setPaused(true)}
+        onFocusCapture={() => setPaused(true)}
       >
+        <p id="campaign-help" className="sr-only">
+          Las campañas cambian automáticamente. Para detenerlas, pasa el cursor,
+          enfoca el banner o pulsa Escape.
+        </p>
         <div className="hero-ring" />
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
@@ -104,45 +108,6 @@ export function Hero() {
             priority
             sizes="(max-width:600px) 45vw, 400px"
           />
-        </div>
-        <div className="hero-controls">
-          <div className="slide-dots">
-            {slides.map((_, i) => (
-              <button
-                key={i}
-                onClick={() => manual(i)}
-                aria-label={`Ver campaña ${i + 1}`}
-                aria-pressed={index === i}
-                className={index === i ? "current" : ""}
-              />
-            ))}
-          </div>
-          <span>
-            {index + 1} / {slides.length}
-          </span>
-          <button
-            onClick={() => setPaused(!paused)}
-            aria-label={
-              paused || reduced ? "Reanudar campañas" : "Pausar campañas"
-            }
-            disabled={!!reduced}
-          >
-            {paused || reduced ? <Play size={14} /> : <Pause size={14} />}
-          </button>
-          <div className="slide-arrows">
-            <button
-              aria-label="Campaña anterior"
-              onClick={() => manual(index - 1)}
-            >
-              <ChevronLeft size={18} />
-            </button>
-            <button
-              aria-label="Campaña siguiente"
-              onClick={() => manual(index + 1)}
-            >
-              <ChevronRight size={18} />
-            </button>
-          </div>
         </div>
       </div>
       <div className="hero-side">

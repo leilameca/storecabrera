@@ -1,6 +1,13 @@
 import Link from "next/link";
-import { MessageCircle, MapPin, Truck, ShoppingBag } from "lucide-react";
+import {
+  MessageCircle,
+  MapPin,
+  Truck,
+  ShoppingBag,
+  Music2,
+} from "lucide-react";
 import { Logo } from "./logo";
+import { businessLinks } from "@/data/business";
 export function Footer() {
   return (
     <>
@@ -29,6 +36,51 @@ export function Footer() {
               <MapPin size={16} />
               Santiago, República Dominicana
             </span>
+            <nav
+              className="social-links"
+              aria-label="Redes sociales de Store Cabrera"
+            >
+              <a
+                href={businessLinks.instagram.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Instagram ${businessLinks.instagram.handle} (abre una pestaña nueva)`}
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                </svg>
+                <span>
+                  Instagram<small>{businessLinks.instagram.handle}</small>
+                </span>
+              </a>
+              <a
+                href={businessLinks.tiktok.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`TikTok ${businessLinks.tiktok.handle} (abre una pestaña nueva)`}
+              >
+                <Music2 size={20} />
+                <span>
+                  TikTok<small>{businessLinks.tiktok.handle}</small>
+                </span>
+              </a>
+            </nav>
           </div>
           <div>
             <h3>Descubre</h3>

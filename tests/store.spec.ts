@@ -138,17 +138,20 @@ test("images, layout, keyboard dialog and accessibility", async ({
     .analyze();
   expect(productA11y.violations).toEqual([]);
 });
-test("favorites, sort, manual campaign controls and modal accessibility", async ({
+test("floating contact, social links, favorites and modal accessibility", async ({
   page,
 }) => {
   await page.goto("/");
-  await page.getByRole("button", { name: "Ver campaña 2" }).click();
-  await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "Tu estilo.",
-  );
+  await expect(page.locator(".main-hero button")).toHaveCount(0);
   await expect(
-    page.getByRole("button", { name: "Reanudar campañas" }),
-  ).toBeVisible();
+    page.getByRole("link", { name: /Hablar con Store Cabrera por WhatsApp/ }),
+  ).toHaveAttribute("href", "https://wa.me/18495328900");
+  await expect(
+    page.getByRole("link", { name: /Instagram @online_store_cabrera/ }),
+  ).toHaveAttribute("href", "https://www.instagram.com/online_store_cabrera/");
+  await expect(
+    page.getByRole("link", { name: /TikTok @online.store.cabr/ }),
+  ).toHaveAttribute("href", "https://www.tiktok.com/@online.store.cabr");
   await page
     .getByRole("button", {
       name: "Guardar Audífonos inalámbricos en favoritos",
