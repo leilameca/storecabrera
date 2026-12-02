@@ -1,0 +1,189 @@
+{
+  "notice": "Fotografías de catálogo de muestra de DummyJSON, no representan inventario real. Verificar derechos y sustituir por fotos comerciales antes de producción. Juguetes: ilustraciones originales SVG; algunas vistas secundarias repiten la fotografía principal.",
+  "products": [
+    {
+      "slug": "bolso-azul",
+      "title": "Blue Women's Handbag",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
+        "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/2.webp"
+      ]
+    },
+    {
+      "slug": "paleta-sombras",
+      "title": "Eyeshadow Palette with Mirror",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp",
+        "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp"
+      ]
+    },
+    {
+      "slug": "set-utensilios",
+      "title": "Bamboo Spatula",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp",
+        "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp"
+      ]
+    },
+    {
+      "slug": "bolso-casual",
+      "title": "Women Handbag Black",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
+        "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/2.webp"
+      ]
+    },
+    {
+      "slug": "mascara-pestanas",
+      "title": "Essence Mascara Lash Princess",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp",
+        "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+      ]
+    },
+    {
+      "slug": "tenis-rojos",
+      "title": "Nike Air Jordan 1 Red And Black",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
+        "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/2.webp"
+      ]
+    },
+    {
+      "slug": "gafas-sol",
+      "title": "Black Sun Glasses",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
+        "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/2.webp"
+      ]
+    },
+    {
+      "slug": "perfume-floral",
+      "title": "Dior J'adore",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+        "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/2.webp"
+      ]
+    },
+    {
+      "slug": "audifonos-inalambricos",
+      "title": "Beats Flex Wireless Earphones",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
+        "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp"
+      ]
+    },
+    {
+      "slug": "telefono-inteligente",
+      "title": "iPhone 13 Pro",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+        "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/2.webp"
+      ]
+    },
+    {
+      "slug": "polvo-maquillaje",
+      "title": "Powder Canister",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp",
+        "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+      ]
+    },
+    {
+      "slug": "soporte-telefono",
+      "title": "Selfie Stick Monopod",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp",
+        "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp"
+      ]
+    },
+    {
+      "slug": "laptop-portatil",
+      "title": "Apple MacBook Pro 14 Inch Space Grey",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+        "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp"
+      ]
+    },
+    {
+      "slug": "lampara-mesa",
+      "title": "Table Lamp",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp",
+        "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp"
+      ]
+    },
+    {
+      "slug": "silla-decorativa",
+      "title": "Knoll Saarinen Executive Conference Chair",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
+        "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/2.webp"
+      ]
+    },
+    {
+      "slug": "reloj-deportivo",
+      "title": "Brown Leather Belt Watch",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
+        "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/2.webp"
+      ]
+    },
+    {
+      "slug": "zapatillas-casuales",
+      "title": "Puma Future Rider Trainers",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
+        "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/2.webp"
+      ]
+    },
+    {
+      "slug": "reloj-clasico",
+      "title": "Longines Master Collection",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp",
+        "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/2.webp"
+      ]
+    },
+    {
+      "slug": "tabla-cocina",
+      "title": "Chopping Board",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp",
+        "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp"
+      ]
+    },
+    {
+      "slug": "termo-acero",
+      "title": "Black Aluminium Cup",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp",
+        "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/2.webp"
+      ]
+    },
+    {
+      "slug": "cartera-mujer",
+      "title": "Heshe Women's Leather Bag",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
+        "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/2.webp"
+      ]
+    },
+    {
+      "slug": "labial-rojo",
+      "title": "Red Lipstick",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp",
+        "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp"
+      ]
+    },
+    {
+      "slug": "camisa-casual",
+      "title": "Man Plaid Shirt",
+      "source": [
+        "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
+        "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/2.webp"
+      ]
+    }
+  ]
+}
